@@ -1,0 +1,20 @@
+{
+  "name": "node-test-beta-1",
+  "version": "1.0.0",
+  "description": "Node Test Beta 1",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DanielLazaro1555/Node-Test-Beta-1.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/DanielLazaro1555/Node-Test-Beta-1/issues"
+  },
+  "homepage": "https://github.com/DanielLazaro1555/Node-Test-Beta-1#readme"
+}

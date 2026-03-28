@@ -1,0 +1,2 @@
+¡Hola desde Node.js! 🚀
+Este archivo fue creado automáticamente.
